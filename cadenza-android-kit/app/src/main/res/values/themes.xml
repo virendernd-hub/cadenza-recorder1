@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Cadenza" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">#0B0B0C</item>
+        <item name="android:colorPrimary">#D6B985</item>
+        <item name="android:colorAccent">#D6B985</item>
+        <item name="android:statusBarColor">#0B0B0C</item>
+        <item name="android:navigationBarColor">#0B0B0C</item>
+    </style>
+</resources>
